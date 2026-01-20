@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corrida Ambiental</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-header">
+        <h1>Corrida Ambiental</h1>
+        <div id="turn-display">Vez do Jogador 1</div>
+    </div>
+    
+    <div class="board-container">
+        <div class="board" id="board"></div>
+    </div>
+
+    <div class="dice-area">
+        <button id="dice-btn" onclick="rodarDado()">
+            <img id="dice-img" src="dado_girando.png" alt="Lançar Dado">
+        </button>
+        <p id="result-msg">Clique no dado para jogar!</p>
+    </div>
+
+    <!-- Perguntas -->
+    <div id="overlay" class="overlay">
+        <div class="modal">
+            <h2 id="question-text">Pergunta</h2>
+            <div id="options" class="options-stack"></div>
+        </div>
+    </div>
+
+    <!-- Vitória -->
+    <div id="win-overlay" class="overlay">
+        <div class="modal">
+            <h1>🏆 VENCEDOR!</h1>
+            <p id="win-message"></p>
+            <button class="opt-btn" onclick="location.reload()">Reiniciar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,160 @@
+body {
+    background-color: #043238;
+    color: #c4f7cc;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+.game-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #58dd72;
+    margin: 0;
+}
+
+#turn-display {
+    font-size: 22px;
+    font-weight: bold;
+    color: #fff;
+}
+
+/* TABULEIRO */
+.board-container {
+    padding: 20px;
+    background: rgba(11, 74, 82, 0.2);
+    border-radius: 20px;
+}
+
+.board {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* LINHAS EM ZIG-ZAG */
+.row {
+    display: flex;
+    gap: 15px;
+}
+
+.row.reverse {
+    flex-direction: row-reverse;
+}
+
+/* CASAS */
+.tile {
+    width: 90px;
+    height: 90px;
+    background: #0b4a52;
+    border: 3px solid #58dd72;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    font-weight: bold;
+    color: rgba(196, 247, 204, 0.4);
+}
+
+.special-tile {
+    background: #1a4a50;
+    color: #58dd72 !important;
+}
+
+/* PEÇAS */
+.p-icon {
+    width: 35px;
+    height: 35px;
+    position: absolute;
+    z-index: 10;
+    transition: all 0.5s ease;
+}
+
+.p1 { top: 5px; left: 5px; }
+.p2 { top: 5px; right: 5px; }
+.p3 { bottom: 5px; left: 5px; }
+
+/* DADO */
+.dice-area {
+    margin-top: 30px;
+    text-align: center;
+}
+
+#dice-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+#dice-img {
+    width: 100px;
+}
+
+#result-msg {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.num-destaque {
+    font-size: 35px;
+    color: #58dd72;
+}
+
+.rolling {
+    animation: shake 0.1s infinite;
+}
+
+@keyframes shake {
+    0% { transform: rotate(0deg); }
+    50% { transform: rotate(5deg); }
+    100% { transform: rotate(0deg); }
+}
+
+/* MODAIS */
+.overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.9);
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+}
+
+.modal {
+    background: #c4f7cc;
+    padding: 30px;
+    border-radius: 20px;
+    color: #043238;
+    text-align: center;
+    max-width: 400px;
+}
+
+.options-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.opt-btn {
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    font-weight: bold;
+    background: #043238;
+    color: #c4f7cc;
+    cursor: pointer;
+}
+
+.opt-btn:hover {
+    background: #0b4a52;
+}

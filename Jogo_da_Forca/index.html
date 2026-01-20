@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forca Ambiental - Proteja a Árvore</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <h1>Forca Ambiental</h1>
+        
+        <div class="hint-box">
+            <span id="hint-text">Carregando pergunta...</span>
+        </div>
+
+        <div id="tree-container">
+            <img id="tree-image" src="fase0.png" alt="Árvore">
+        </div>
+
+        <div id="word-display">_ _ _ _ _</div>
+
+        <div class="keyboard" id="keyboard"></div>
+
+        <button id="reset-btn" onclick="iniciarJogo()">Novo Jogo</button>
+    </div>
+
+    <div id="overlay" class="overlay">
+        <div class="modal">
+            <h1 id="modal-title">Resultado</h1>
+            <p id="modal-message"></p>
+            <button class="modal-btn" onclick="iniciarJogo()">Jogar Novamente</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
